@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibrant India | Adventure Awaits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <header class="navbar">
+    <a class="logo" href="index.html">Vibrant<span>India</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav class="nav-links">
+      <a class="active" href="index.html">Home</a>
+      <a href="states.html">States</a>
+      <a href="seasons.html">Seasons</a>
+      <a href="guide.html">Travel Guide</a>
+      <a href="gallery.html">Gallery</a>
+    </nav>
+    <button class="theme-toggle" type="button" data-theme-toggle>Theme</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content reveal">
+        <h1>Explore the Soul of India</h1>
+        <p>Discover mountains, deserts, coasts, forests, weather-smart planning, and safe adventure travel through a polished interactive website.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="states.html">Start Exploring</a>
+          <button class="btn btn-ghost" type="button" data-video="https://www.youtube.com/embed/IgAnj6r1O48">Watch Film</button>
+        </div>
+      </div>
+
+      <aside class="hero-card reveal">
+        <span class="panel-label">Project Highlights</span>
+        <div class="mini-stat"><strong data-counter="5">0</strong><span>Complete pages</span></div>
+        <div class="mini-stat"><strong data-counter="12">0</strong><span>JavaScript features</span></div>
+        <div class="mini-stat"><strong data-counter="2">0</strong><span>Live APIs</span></div>
+      </aside>
+    </section>
+
+    <section class="section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Adventure categories</p>
+        <h2>Choose Your Travel Mood</h2>
+        <p>Click a card to open an elegant travel advisory with live weather support.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="image-card adventure-card reveal" data-location="Leh" data-type="trekking" data-title="Himalayan Trekking">
+          <img src="https://images.unsplash.com/photo-1544198365-f5d60b6d8190?q=80&w=1400&auto=format&fit=crop" alt="Himalayan mountain landscape">
+          <div class="card-content"><span class="tag">High altitude</span><h3>Trekking</h3><p>Walk through cold deserts, monasteries, ridgelines, and dramatic Himalayan passes.</p></div>
+        </article>
+
+        <article class="image-card adventure-card reveal" data-location="Port Blair" data-type="water" data-title="Island Water Sports">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1400&auto=format&fit=crop" alt="Tropical beach">
+          <div class="card-content"><span class="tag">Ocean escape</span><h3>Water Sports</h3><p>Dive, snorkel, kayak, and chase coral-blue water across India's island trails.</p></div>
+        </article>
+
+        <article class="image-card adventure-card reveal" data-location="Jaisalmer" data-type="desert" data-title="Desert Safari">
+          <img src="https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?q=80&w=1400&auto=format&fit=crop" alt="Golden desert dunes">
+          <div class="card-content"><span class="tag">Golden sands</span><h3>Desert Safari</h3><p>Ride through the Thar, watch sunset dunes, and sleep under clear desert skies.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section panel reveal">
+      <div>
+        <p class="eyebrow">Interactive JavaScript</p>
+        <h2>Quick Trip Planner</h2>
+        <p>Choose your preferred climate and travel style. JavaScript recommends a destination instantly.</p>
+      </div>
+      <form class="form-grid" id="plannerForm">
+        <label>Climate
+          <select name="climate">
+            <option value="cold">Cold and mountain air</option>
+            <option value="warm">Warm and sunny</option>
+            <option value="green">Rainforest and waterfalls</option>
+          </select>
+        </label>
+        <label>Adventure
+          <select name="activity">
+            <option value="trek">Trekking</option>
+            <option value="water">Water sports</option>
+            <option value="culture">Culture plus nature</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit">Recommend Place</button>
+      </form>
+      <div class="result-box" id="plannerResult"><strong>Ladakh</strong><p>Cold air, big landscapes, and iconic high-altitude trekking routes.</p></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading reveal"><p class="eyebrow">Premium routes</p><h2>Signature Indian Adventure Routes</h2></div>
+      <div class="route-grid">
+        <article class="route-card reveal"><span>01</span><h3>Himalayan Circuit</h3><p>Ladakh, Sikkim, and Uttarakhand for passes, lakes, rafting, and mountain culture.</p><div class="route-meta"><b>9 days</b><b>High thrill</b></div></article>
+        <article class="route-card reveal"><span>02</span><h3>Coastal Escape</h3><p>Kerala and Andaman for backwaters, beaches, scuba diving, and kayaking.</p><div class="route-meta"><b>6 days</b><b>Relaxed thrill</b></div></article>
+        <article class="route-card reveal"><span>03</span><h3>Heritage Wild Trail</h3><p>Rajasthan, Karnataka, and Madhya Pradesh for forts, forests, safaris, and ruins.</p><div class="route-meta"><b>8 days</b><b>Balanced</b></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><strong>Vibrant India</strong><p>Built with responsive HTML, modern CSS, JavaScript, localStorage, filters, modals, forms, and APIs.</p></footer>
+
+  <button class="back-top" type="button" data-back-top>&uarr;</button>
+  <div class="toast" data-toast></div>
+
+  <div class="advisory-modal" data-advisory-modal>
+    <div class="advisory-card">
+      <button class="modal-close" type="button" data-close-advisory>&times;</button>
+      <span class="tag" data-advisory-label>Travel Advisory</span>
+      <h2 data-advisory-title>Adventure Advisory</h2>
+      <div class="advisory-metrics">
+        <div><strong data-advisory-temp>--</strong><span>Temperature</span></div>
+        <div><strong data-advisory-status>Ready</strong><span>Travel status</span></div>
+      </div>
+      <p data-advisory-copy>Preparing your destination advice.</p>
+      <a class="btn btn-primary" href="guide.html">Open Travel Guide</a>
+    </div>
+  </div>
+
+  <div class="video-modal" data-video-modal>
+    <button class="modal-close" type="button" data-close-video>&times;</button>
+    <iframe class="video-frame" data-video-frame title="India travel video" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibrant India | Travel Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="guide">
+  <header class="navbar">
+    <a class="logo" href="index.html">Vibrant<span>India</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="states.html">States</a>
+      <a href="seasons.html">Seasons</a>
+      <a class="active" href="guide.html">Travel Guide</a>
+      <a href="gallery.html">Gallery</a>
+    </nav>
+    <button class="theme-toggle" type="button" data-theme-toggle>Theme</button>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-header reveal">
+      <p class="eyebrow">Before you go</p>
+      <h1>Smart Travel <span>Safety Guide</span></h1>
+      <p>A checklist, budget estimator, and live API weather lookup for practical adventure planning.</p>
+    </section>
+
+    <section class="guide-layout">
+      <aside class="guide-panel reveal">
+        <h2>Trip Readiness</h2>
+        <p>Tick items as you prepare. Progress is saved using localStorage.</p>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        <strong id="progressText">0% ready</strong>
+        <button class="btn btn-primary" type="button" id="resetChecklist">Reset Checklist</button>
+      </aside>
+
+      <section class="checklist reveal" id="checklist">
+        <label><input type="checkbox"> Confirm permits, ID proof, and booking details.</label>
+        <label><input type="checkbox"> Save offline maps and emergency contacts.</label>
+        <label><input type="checkbox"> Pack weather-specific clothing and comfortable shoes.</label>
+        <label><input type="checkbox"> Carry first-aid, sunscreen, power bank, and reusable water bottle.</label>
+        <label><input type="checkbox"> Check local weather and road conditions before departure.</label>
+        <label><input type="checkbox"> Share itinerary with family or friends.</label>
+      </section>
+    </section>
+
+    <section class="section">
+      <div class="section-heading reveal"><p class="eyebrow">Useful advice</p><h2>Essential Travel Tips</h2></div>
+      <div class="tips-grid">
+        <article class="tip-card reveal"><span>01</span><h3>Respect Local Culture</h3><p>Dress thoughtfully, ask before taking photos, and follow local customs.</p></article>
+        <article class="tip-card reveal"><span>02</span><h3>Travel Sustainably</h3><p>Avoid littering, refill bottles, and choose local guides to support communities.</p></article>
+        <article class="tip-card reveal"><span>03</span><h3>Prepare for Altitude</h3><p>In mountain regions, rest after arrival, hydrate well, and avoid rushing.</p></article>
+        <article class="tip-card reveal"><span>04</span><h3>Stay Flexible</h3><p>Weather can change quickly. Keep buffer time for safer travel.</p></article>
+      </div>
+    </section>
+
+    <section class="section panel reveal">
+      <div><p class="eyebrow">Smart planning</p><h2>Trip Budget Estimator</h2><p>Estimate travel cost using style, number of days, and travellers.</p></div>
+      <form class="form-grid" id="budgetForm">
+        <label>Travel style
+          <select name="style">
+            <option value="2800">Backpacker</option>
+            <option value="5200" selected>Comfort</option>
+            <option value="8900">Premium</option>
+          </select>
+        </label>
+        <label>Days <input type="number" name="days" min="1" max="30" value="5"></label>
+        <label>Travellers <input type="number" name="travellers" min="1" max="12" value="2"></label>
+        <button class="btn btn-primary" type="submit">Calculate</button>
+      </form>
+      <div class="result-box" id="budgetResult"><strong>Rs 52,000</strong><p>Estimated budget</p></div>
+    </section>
+
+    <section class="section panel reveal">
+      <div><p class="eyebrow">Live API feature</p><h2>Destination Weather Lookup</h2><p>Search any city using Open-Meteo geocoding and forecast APIs.</p></div>
+      <form class="form-grid" id="weatherForm">
+        <label>Destination <input type="search" name="city" placeholder="Example: Manali, Jaipur, Kochi" value="Manali" required></label>
+        <button class="btn btn-primary" type="submit">Check Weather</button>
+      </form>
+      <div class="result-box" id="weatherResult">Enter a city and check current travel weather.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><strong>Vibrant India</strong><p>Stay prepared, travel responsibly, and keep the adventure safe.</p></footer>
+
+  <button class="back-top" type="button" data-back-top>&uarr;</button>
+  <div class="toast" data-toast></div>
+  <script src="script.js"></script>
+</body>
+</html>

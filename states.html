@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibrant India | States</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="states">
+  <header class="navbar">
+    <a class="logo" href="index.html">Vibrant<span>India</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a class="active" href="states.html">States</a>
+      <a href="seasons.html">Seasons</a>
+      <a href="guide.html">Travel Guide</a>
+      <a href="gallery.html">Gallery</a>
+    </nav>
+    <button class="theme-toggle" type="button" data-theme-toggle>Theme</button>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-header reveal">
+      <p class="eyebrow">Destination map</p>
+      <h1>Explore India's <span>Geographic Wonders</span></h1>
+      <p>Search, filter, and open destination details using dynamic JavaScript rendering.</p>
+    </section>
+
+    <section class="filter-bar reveal">
+      <label>Search destination
+        <input type="search" id="stateSearch" placeholder="Try rafting, tiger, November, beach, Coorg">
+      </label>
+      <div class="filter-actions">
+        <button class="filter-btn active" type="button" data-filter="all">All</button>
+        <button class="filter-btn" type="button" data-filter="mountain">Mountains</button>
+        <button class="filter-btn" type="button" data-filter="water">Water</button>
+        <button class="filter-btn" type="button" data-filter="wildlife">Wildlife</button>
+        <button class="filter-btn" type="button" data-filter="heritage">Heritage</button>
+      </div>
+    </section>
+
+    <p class="result-count" id="resultCount">Showing destinations</p>
+    <section class="states-grid" id="statesGrid"></section>
+  </main>
+
+  <div class="detail-modal" data-detail-modal>
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-detail>&times;</button>
+      <span class="tag" id="modalTag">Destination</span>
+      <h2 id="modalTitle">Destination</h2>
+      <p id="modalCopy"></p>
+      <div class="detail-list">
+        <p><strong>Best time:</strong> <span id="modalSeason"></span></p>
+        <p><strong>Thrill level:</strong> <span id="modalThrill"></span></p>
+      </div>
+      <a class="btn btn-primary" href="guide.html">Prepare Checklist</a>
+    </div>
+  </div>
+
+  <footer class="site-footer"><strong>Vibrant India</strong><p>Explore destinations by landscape, activity, climate, and travel style.</p></footer>
+
+  <button class="back-top" type="button" data-back-top>&uarr;</button>
+  <div class="toast" data-toast></div>
+  <script src="script.js"></script>
+</body>
+</html>

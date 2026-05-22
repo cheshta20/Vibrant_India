@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibrant India | Seasons</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="seasons">
+  <header class="navbar">
+    <a class="logo" href="index.html">Vibrant<span>India</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="states.html">States</a>
+      <a class="active" href="seasons.html">Seasons</a>
+      <a href="guide.html">Travel Guide</a>
+      <a href="gallery.html">Gallery</a>
+    </nav>
+    <button class="theme-toggle" type="button" data-theme-toggle>Theme</button>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-header reveal">
+      <p class="eyebrow">Travel calendar</p>
+      <h1>Best Seasons to <span>Explore India</span></h1>
+      <p>Use interactive tabs to match weather, destination, and activity before planning your trip.</p>
+    </section>
+
+    <section class="season-buttons reveal">
+      <button class="season-tab active" type="button" data-season="winter">Winter</button>
+      <button class="season-tab" type="button" data-season="summer">Summer</button>
+      <button class="season-tab" type="button" data-season="monsoon">Monsoon</button>
+    </section>
+
+    <section class="season-stage reveal">
+      <img id="seasonImage" src="https://images.unsplash.com/photo-1483347756197-71ef80e95f73?q=80&w=1400&auto=format&fit=crop" alt="Winter destination">
+      <div class="season-copy">
+        <span class="tag" id="seasonMonths">October to February</span>
+        <h2 id="seasonTitle">Winter Adventures</h2>
+        <p id="seasonDescription">Snow-laden Himalayan views, comfortable desert safaris, clear skies, and cozy travel weather.</p>
+        <div class="season-facts">
+          <p><strong>Prime picks:</strong> <span id="seasonPicks">Himachal Pradesh, Kashmir, Rajasthan</span></p>
+          <p><strong>Best for:</strong> <span id="seasonBest">Snow views, desert camping, family trips</span></p>
+        </div>
+        <a class="btn btn-primary" href="states.html">View Matching States</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="route-grid">
+        <article class="timeline-item reveal"><span>Oct-Feb</span><h3>Winter</h3><p>Best for deserts, snow, heritage tours, city walks, and clear photography days.</p></article>
+        <article class="timeline-item reveal"><span>Mar-Jun</span><h3>Summer</h3><p>Best for high-altitude escapes like Ladakh, Sikkim, Himachal, and Uttarakhand.</p></article>
+        <article class="timeline-item reveal"><span>Jul-Sep</span><h3>Monsoon</h3><p>Best for waterfalls, Western Ghats, Kerala, Meghalaya, and lush green landscapes.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><strong>Vibrant India</strong><p>Plan smarter by matching every destination with the right Indian season.</p></footer>
+
+  <button class="back-top" type="button" data-back-top>&uarr;</button>
+  <div class="toast" data-toast></div>
+  <script src="script.js"></script>
+</body>
+</html>
